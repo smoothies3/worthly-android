@@ -1,0 +1,32 @@
+/* The forest palette shares the controls and layout of the light theme. */
+:root{--ink:#293b2a;--sub:#6b5b40;--green:#2d5d40;--mint:#e7edc7;--line:#e4cfa6;--paper:#fff1cf}
+html{background:#183c30}
+#app{background:#234735}
+#settings{color:#fff2cf;background:#203e30de;border:1px solid #fff0bc99}
+main{margin:-17px 7px 0;border-radius:22px 22px 0 0;padding-inline:18px;border:2px solid #694d2f;border-bottom:0;box-shadow:inset 0 0 0 3px #eac488,inset 0 0 0 5px #fff5d9}
+.tabs{background:#ecd3a2;box-shadow:inset 0 1px 3px #90653244}
+.tabs button{color:#6b4d2e}
+.tabs button.on{background:#325f43;color:#fff4d6;box-shadow:0 2px 3px #54341630}
+.amount>span{color:#624d31;font-weight:780}
+.price{color:#24412c}
+.price input::placeholder{color:#96876c}
+.rate{color:#4b6139}
+.answer{border:1px solid #bdca8a;background:linear-gradient(125deg,#edf2cc,#e1e9b9);border-radius:18px;box-shadow:0 2px 0 #bac58a55}
+.answer .time{color:#274d2c}
+.answer p{color:#425a33}
+.answer.error{background:#ffdfbd;border-color:#e2af7e}
+.btn{box-shadow:inset 0 -3px #17382755;color:#fff9e7}
+.btn.secondary,.round{background:#f0d7a3;color:#584122;box-shadow:inset 0 -3px #ac814433}
+.btn.warn{color:#852d1c}
+nav{background:#1b3d30;border-color:#64835d}
+nav button{color:#c6d6bd}
+nav button.on{color:#ffda8b}
+nav button.on:before{background:#ffcd70}
+.card,.entry .sign{background:#f7e5b9}
+.card{border:1px solid #ebcd91}
+.entry .sign.buy{background:#f8deb0}
+.entry .sign:not(.buy){background:#deeabe}
+.entry>.icon{color:#8f805c}
+.bar i{background:#84a772}.bar:last-child i{background:#346443}.bar.empty i{background:#d5be8d}
+.field input{border-color:#cda875;background:#fff9e9}
+@media(max-width:355px){main{margin-inline:4px;padding-inline:13px}}
